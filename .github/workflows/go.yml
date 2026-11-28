@@ -19,3 +19,6 @@ jobs:
       gh_token: ${{ secrets.GITHUB_TOKEN }}
     with:
       min_test_coverage_percent: 100
+      allowed_imports: |
+        # Tests in telegramdalgo use the dalgo in-memory adapter as a fake store.
+        github.com/bots-go-framework/bots-fw-telegram-dalgo/telegramdalgo github.com/dal-go/dalgo/adapters/dalgo2memory
